@@ -6,7 +6,7 @@
 "How can I improve scan quality?"
 - Ensure sufficient lighting in the scanned environment.
 
-# Troubleshooting:
+# Troubleshooting
 **Issue:** Connection errors between HoloLens and Grasshopper. Microsoft Hololens 2 does not appear within the Grasshopper environment.
 **Solution:** Restart both devices and reconnect.
 
