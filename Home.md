@@ -11,8 +11,6 @@ Welcome to the Grasshopper 3D Scanning Wiki! This project integrates Microsoft H
 # Quick link.
 Grasshopper definition file: [Download](https://github.com/LoyWeiWin/Grasshopper_3DScanning/tree/main/GrasshopperFiles)
 
-Fologram setup: [Learn More](https://docs.fologram.com/d88d3f705c2e44f3994fe28483553f8b#Fologram_for_Hololens)
-
 # Have questions? 
-Check the [FAQ](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/FAQ-and-Troubleshooting) or contact us at loyweiwin@gmail.com.
+Feel free to reach out via email: loyweiwin@gmail.com.
 
