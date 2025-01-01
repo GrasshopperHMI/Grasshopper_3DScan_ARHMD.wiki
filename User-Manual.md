@@ -1,6 +1,6 @@
 # **Getting Started**
 - Open the Grasshopper definition file provided in this repository.
-- Power on your Microsoft HoloLens 2 and ensure it is properly set up.
+- Power on your Microsoft HoloLens 2 and ensure it is properly set up, assuming the research mode been activated.
 - Launch the Fologram application on your HoloLens.
 - Use the QR code displayed within Grasshopper to establish a connection between the HoloLens and Grasshopper.
 
