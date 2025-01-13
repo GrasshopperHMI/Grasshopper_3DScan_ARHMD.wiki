@@ -5,6 +5,8 @@
 3. **Research Mode**: Research Mode must be enabled on the HoloLens 2 to access the infrared (IR) camera, which is critical for scanning.
    - Follow the instructions here to enable Research Mode: [Fologram Research Mode Guide](https://docs.fologram.com/e0299e1613584158b8c9a5ec6d1bfad5#Enabling_Research_Mode)
 
+https://docs.fologram.com/d19731141fc648d08681b02e48652abf#Installing_Fologram_for_HoloLens
+
 ## Installation
 1. Clone this repository to your local machine:
    ```bash
