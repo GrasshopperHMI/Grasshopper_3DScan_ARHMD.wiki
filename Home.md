@@ -14,7 +14,7 @@ This Wiki is organized into the following sections:
 4. [**References and Resources**](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/04_References-and-Resources)  
    Additional resources, including manuals, research papers, and related projects.
 
-# Quick link.
+## Quick link.
 Grasshopper definition file: [Download](https://github.com/LoyWeiWin/Grasshopper_3DScanning/tree/main/GrasshopperFiles)
 
 
