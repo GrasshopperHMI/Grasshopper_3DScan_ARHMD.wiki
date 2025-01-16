@@ -18,12 +18,5 @@
 
 3. Research Mode must be enabled on the HoloLens 2 to access the infrared (IR) camera, which is critical for scanning. Follow the instructions here to enable Research Mode: [Fologram Research Mode Guide](https://docs.fologram.com/e0299e1613584158b8c9a5ec6d1bfad5#Enabling_Research_Mode)
 
-## Usage
-1. Connect the HoloLens 2 to Grasshopper via the Fologram plugin.
-2. Launch the scanning workflow provided in the Grasshopper file.
-3. Use the HoloLens 2 to scan your physical artifact. The resulting point cloud will be visualized in Grasshopper in real time.
-4. Export or process the point cloud data as needed for your research or design purposes.
 
-> [!IMPORTANT]  
-> Check the Fologram website for updates. [https://fologram.com/](https://fologram.com/)
 
