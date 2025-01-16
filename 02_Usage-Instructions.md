@@ -1,14 +1,48 @@
-# **Getting Started**
-- Open the Grasshopper definition file provided in this repository.
-- Power on your Microsoft HoloLens 2 and ensure it is properly set up, assuming the research mode been activated.
-- Launch the Fologram application on your HoloLens.
-- Use the QR code displayed within Grasshopper to establish a connection between the HoloLens and Grasshopper.
+# Usage Guide for 3D Scanning Workflow with Microsoft HoloLens 2 & Grasshopper
 
-# **Using the Workflow**
-- Access the Fologram menu on your HoloLens.
-- Begin scanning objects by selecting the "Scan" option. As you scan, a bounding box will appear around each captured object in the augmented reality (AR) environment.
-- If you encounter glitches or performance issues, consider deactivating the visibility of the bounding boxes. This can improve the overall experience within the AR environment.
+## Getting Started
+1. **Prepare Your Setup**
+   - Open the Grasshopper definition file provided in this repository.
+   - Power on your Microsoft HoloLens 2 and ensure it is properly set up. Ensure **Research Mode** is activated.
+   - Launch the **Fologram** application on your HoloLens.
 
-# **Saving Scans**
-- Once scanning is complete, export the captured data as point files directly from Grasshopper. 
+2. **Establish Connection**
+   - In the Rhino command bar, type `Fologram` to activate the Fologram panel.
+   - Click the **Connect** button in the panel. A QR code will appear in Grasshopper.
+   - Scan the QR code with your HoloLens to establish a connection between the HoloLens and Grasshopper.
+
+---
+
+## Using the Workflow
+1. **Access the Fologram Menu**
+   - Raise your palm facing toward you to pull up the Fologram menu on your HoloLens.
+   - Select the **purple button** to access scanning options.
+
+2. **Begin Scanning**
+   - Press the `00_ClickToScan` button in the Grasshopper definition to start scanning.  
+   - As you scan, a bounding box will appear around each captured object in the augmented reality (AR) environment.
+
+3. **Visualize Scanned Regions** *(Optional)*  
+   - Activate `01_VisualiseScannedRegion` in Grasshopper to view previously scanned regions.  
+   - **Note**: This feature requires significant computational power. If you experience glitches or reduced performance on HoloLens, deactivate this function to improve stability.
+
+4. **Reset Scanned Data**  
+   - If you want to discard previously scanned data, press the `02_Reset` button in the Grasshopper definition.
+
+---
+
+## Saving Scanned Data
+1. **Internalize Point Cloud Data**
+   - Once scanning is complete, internalize the point cloud data in Grasshopper to save it.
+   
+---
+
+## Tips for Optimal Performance
+- If you encounter glitches or performance issues while scanning, consider deactivating bounding box visibility. This can significantly improve the AR experience.  
+- Ensure the HoloLens is fully charged and operating in a well-lit environment for best results.
+
+---
+
+## Additional Notes
+- For a troubleshooting, consult the [Wiki](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki).
 
