@@ -1,5 +1,3 @@
-# Usage Guide for 3D Scanning Workflow with Microsoft HoloLens 2 & Grasshopper
-
 ## Getting Started
 1. **Prepare Your Setup**
    - Open the Grasshopper definition file provided in this repository.
@@ -11,7 +9,6 @@
    - Click the **Connect** button in the panel. A QR code will appear in Grasshopper.
    - Scan the QR code with your HoloLens to establish a connection between the HoloLens and Grasshopper.
 
----
 
 ## Using the Workflow
 1. **Access the Fologram Menu**
@@ -29,20 +26,12 @@
 4. **Reset Scanned Data**  
    - If you want to discard previously scanned data, press the `02_Reset` button in the Grasshopper definition.
 
----
 
 ## Saving Scanned Data
 1. **Internalize Point Cloud Data**
    - Once scanning is complete, internalize the point cloud data in Grasshopper to save it.
    
----
 
 ## Tips for Optimal Performance
 - If you encounter glitches or performance issues while scanning, consider deactivating bounding box visibility. This can significantly improve the AR experience.  
 - Ensure the HoloLens is fully charged and operating in a well-lit environment for best results.
-
----
-
-## Additional Notes
-- For a troubleshooting, consult the [Wiki](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki).
-
