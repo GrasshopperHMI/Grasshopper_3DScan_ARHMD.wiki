@@ -1,20 +1,22 @@
-## Tool & Equipment
-1. **Microsoft HoloLens 2**: Install [Fologram plugin](https://docs.fologram.com/d88d3f705c2e44f3994fe28483553f8b#Fologram_for_Hololens) to Microsoft HoloLens 2 device & link Fologram account to the device.
-2. **Fologram Plugin**: Install the Fologram plugin for Grasshopper. This is essential for enabling communication between HoloLens 2 and Grasshopper.
-   - [Download and install Fologram](https://fologram.com/)
-3. **Research Mode**: Research Mode must be enabled on the HoloLens 2 to access the infrared (IR) camera, which is critical for scanning.
-   - Follow the instructions here to enable Research Mode: [Fologram Research Mode Guide](https://docs.fologram.com/e0299e1613584158b8c9a5ec6d1bfad5#Enabling_Research_Mode)
+## Getting Started
 
-https://docs.fologram.com/d19731141fc648d08681b02e48652abf#Installing_Fologram_for_HoloLens
+### Tool and Software Requirements
+1. Download a trial version of [Rhino 8](https://www.rhino3d.com/download/).
+2. Install the [Fologram](https://fologram.com/download) plug-in by following [these](https://docs.fologram.com/06a14a21e33a4406ba047ad84e03c53b#Fologram_for_Rhino) instructions:
+3. Microsoft Hololens 2
 
-## Installation
-1. Clone this repository to your local machine:
-   ```bash
-   git clone https://github.com/yourusername/grasshopper_3dscanning.git
-   ```
-2. Open the Grasshopper files included in the repository using Grasshopper for Rhino.
-3. Ensure that the Fologram plugin is installed and properly configured.
-4. Enable Research Mode on your HoloLens 2 if not already done.
+## Connecting to the Microsoft Hololens 2
+
+> Begin by powering on and starting the Hololens.
+
+1. Once the robot is fully powered on, check if `Fologram` is installed in the device
+
+> [!IMPORTANT]  
+> If `Fologram` app is not yet been installed. See the installation tips [here](https://docs.fologram.com/d19731141fc648d08681b02e48652abf).
+
+2. Attach the Microsoft Hololens 2 to the [Fologram account](https://docs.fologram.com/dbd97d5d8d2a4233b7a5181a49a3e37d#Attaching_devices_to_your_Fologram_account).
+
+3. Research Mode must be enabled on the HoloLens 2 to access the infrared (IR) camera, which is critical for scanning. Follow the instructions here to enable Research Mode: [Fologram Research Mode Guide](https://docs.fologram.com/e0299e1613584158b8c9a5ec6d1bfad5#Enabling_Research_Mode)
 
 ## Usage
 1. Connect the HoloLens 2 to Grasshopper via the Fologram plugin.
@@ -22,9 +24,6 @@ https://docs.fologram.com/d19731141fc648d08681b02e48652abf#Installing_Fologram_f
 3. Use the HoloLens 2 to scan your physical artifact. The resulting point cloud will be visualized in Grasshopper in real time.
 4. Export or process the point cloud data as needed for your research or design purposes.
 
-## Notes
-- Make sure Research Mode is enabled before attempting to use the IR camera for scanning. Refer to [this guide](https://docs.fologram.com/e0299e1613584158b8c9a5ec6d1bfad5#Enabling_Research_Mode) for step-by-step instructions.
-- Check the Fologram website for updates and additional support: [https://fologram.com/](https://fologram.com/)
+> [!IMPORTANT]  
+> Check the Fologram website for updates. [https://fologram.com/](https://fologram.com/)
 
-3. **Research Mode**: Research Mode must be enabled on the HoloLens 2 to access the infrared (IR) camera, which is critical for scanning.
-   - Follow the instructions here to enable Research Mode: [Fologram Research Mode Guide](https://docs.fologram.com/e0299e1613584158b8c9a5ec6d1bfad5#Enabling_Research_Mode)
