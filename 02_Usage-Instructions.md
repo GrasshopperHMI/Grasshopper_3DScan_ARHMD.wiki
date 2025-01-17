@@ -10,7 +10,7 @@
    - Scan the QR code with your HoloLens to establish a connection between the HoloLens and Grasshopper.
 
 
-      <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/img/IMG_Fologram_Fail1_Solution1.3.png?raw=true" alt="Scanning XRStart" width="500">
+      <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Img/IMG_Fologram_Fail1_Solution1.3.png?raw=true" alt="Scanning XRStart" width="500">
 
 
 ## Using the Workflow
@@ -25,7 +25,7 @@
 3. **Visualize Scanned Regions** *(Optional)*  
    - Activate `01_VisualiseScannedRegion` in Grasshopper to view previously scanned regions.  
 
-      <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/img/IMG_ActivateScanningVisibility.png?raw=true" alt="Scanning XRStart" width="500">
+      <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Img/IMG_ActivateScanningVisibility.png?raw=true" alt="Scanning XRStart" width="500">
 
    - **Note**: This feature requires significant computational power. If you experience glitches or reduced performance on HoloLens, deactivate this function to improve stability.
 
