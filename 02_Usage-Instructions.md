@@ -10,6 +10,9 @@
    - Scan the QR code with your HoloLens to establish a connection between the HoloLens and Grasshopper.
 
 
+   <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/img/IMG_Fologram_Fail1_Solution1.3.png?raw=true" alt="Scanning XRStart" width="500">
+
+
 ## Using the Workflow
 1. **Access the Fologram Menu**
    - Raise your palm facing toward you to pull up the Fologram menu on your HoloLens.
