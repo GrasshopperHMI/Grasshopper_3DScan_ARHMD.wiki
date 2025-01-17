@@ -24,16 +24,19 @@
 
 3. **Visualize Scanned Regions** *(Optional)*  
    - Activate `01_VisualiseScannedRegion` in Grasshopper to view previously scanned regions.  
+
+      <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/img/IMG_ActivateScanningVisibility.png?raw=true" alt="Scanning XRStart" width="500">
+
    - **Note**: This feature requires significant computational power. If you experience glitches or reduced performance on HoloLens, deactivate this function to improve stability.
 
 4. **Reset Scanned Data**  
    - If you want to discard previously scanned data, press the `02_Reset` button in the Grasshopper definition.
-
+      <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Video/Vid_ResetInputData.gif?raw=true" alt="Scanning ResetInput" width="500">
 
 ## Saving Scanned Data
 1. **Internalize Point Cloud Data**
    - Once scanning is complete, internalize the point cloud data in Grasshopper to save it.
-   
+         <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Video/Vid_InternalisedData.gif?raw=true" alt="Scanning ResetInput" width="500">
 
 ## Tips for Optimal Performance
 - If you encounter glitches or performance issues while scanning, consider deactivating bounding box visibility. This can significantly improve the AR experience.  
