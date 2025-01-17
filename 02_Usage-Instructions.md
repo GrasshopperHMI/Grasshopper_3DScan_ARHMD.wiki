@@ -36,7 +36,7 @@
 ## Saving Scanned Data
 1. **Internalize Point Cloud Data**
    - Once scanning is complete, internalize the point cloud data in Grasshopper to save it.
-         <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Video/Vid_InternalisedData.gif?raw=true" alt="Scanning ResetInput" width="500">
+         <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Video/Vid_InternalisedData.gif?raw=true" alt="Scanning InternalisedInput" width="500">
 
 ## Tips for Optimal Performance
 - If you encounter glitches or performance issues while scanning, consider deactivating bounding box visibility. This can significantly improve the AR experience.  
