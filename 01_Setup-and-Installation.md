@@ -4,6 +4,7 @@
 1. Download a trial version of [Rhino 8](https://www.rhino3d.com/download/).
 2. Install the [Fologram](https://fologram.com/download) plug-in by following [these](https://docs.fologram.com/06a14a21e33a4406ba047ad84e03c53b#Fologram_for_Rhino) instructions:
 3. Microsoft Hololens 2
+4. Install [Volvox](https://www.food4rhino.com/en/app/volvox) plugin if you wish to use the post-processing Grasshopper definition. Alternatively, feel free to export the pointcloud as a ply. file and import to [cloudcompare](https://www.danielgm.net/cc/) for post-processing..
 
 ## Connecting to the Microsoft Hololens 2
 
