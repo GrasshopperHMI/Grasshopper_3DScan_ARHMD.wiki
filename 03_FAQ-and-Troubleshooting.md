@@ -2,6 +2,8 @@
 1. "Why is my scan not appearing in Grasshopper?"
 - Potential root cause: Ensure the HoloLens is properly connected to the computer.
 - Potential root cause: Visibility of the bounding boxes is deactivated. 
+   <img src="https://github.com/LoyWeiWin/Grasshopper_3DScanning/blob/main/Assets/Img/IMG_ActivateScanningVisibility.png?raw=true" alt="Fail" width="500">
+
 
 2. "How can I improve scan quality?"
 - Solution: Ensure sufficient lighting in the scanned environment.
